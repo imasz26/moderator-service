@@ -5,8 +5,6 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-console.log(`KEY ${process.env.OPENAI_API_KEY}`); // Sprawdzenie, czy klucz jest poprawnie wczytany
-
 const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });
