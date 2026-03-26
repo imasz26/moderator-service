@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* Podstawowe ustawienia */
+    "target": "ES2022",                                  /* Nowoczesny JS wspierający async/await */
+    "module": "CommonJS",                                /* Standard dla Node.js (lub NodeNext dla ESM) */
+    "lib": ["ES2022"],                                   /* Biblioteki typów dla środowiska */
+    
+    /* Ścieżki i budowanie */
+    "rootDir": "./src",                                  /* Gdzie szukać plików źródłowych .ts */
+    "outDir": "./dist",                                  /* Gdzie zapisać skompilowane pliki .js */
+    "baseUrl": ".",                                      
+    
+    /* Ścisła kontrola typów (Zalecane) */
+    "strict": true,                                      /* Włącza wszystkie opcje sprawdzania typów */
+    "noImplicitAny": true,                               /* Błąd, gdy typ nie jest jawnie określony */
+    "skipLibCheck": true,                                /* Przyspiesza kompilację pomijając node_modules */
+    
+    /* Interoperacyjność modułów */
+    "esModuleInterop": true,                             /* Umożliwia importowanie modułów CommonJS jako domyślnych */
+    "resolveJsonModule": true,                           /* Pozwala na importowanie plików .json */
+    "moduleResolution": "node",                          /* Sposób szukania modułów przez TS */
+    "forceConsistentCasingInFileNames": true             /* Ważne przy pracy w różnych systemach (Windows/Linux) */
+  },
+  "include": ["src/**/*"],                               /* Uwzględnij wszystkie pliki w folderze src */
+  "exclude": ["node_modules", "**/*.test.ts"]            /* Wyklucz biblioteki i testy z budowania */
+}

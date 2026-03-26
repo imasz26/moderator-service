@@ -1,0 +1,30 @@
+{
+  "name": "ai-content-moderator",
+  "version": "1.0.0",
+  "description": "Asynchroniczny klasyfikator treści AI",
+  "main": "dist/producer.js",
+  "engines": {
+    "node": ">=14.0.0 <17.0.0",
+    "npm": ">=6.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start:api": "node dist/producer.js",
+    "start:worker": "node dist/worker.js",
+    "dev:api": "ts-node src/producer.ts",
+    "dev:worker": "ts-node src/worker.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "bullmq": "^5.4.0",
+    "dotenv": "^16.4.5",
+    "fastify": "^5.8.4",
+    "ioredis": "^5.3.2",
+    "openai": "^4.28.4"
+  },
+  "devDependencies": {
+    "@types/node": "16.18.126",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
